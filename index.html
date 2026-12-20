@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InternX - Student Internship Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">INTERN<span>X.</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#internships">Internships</a>
+        <a href="#applications">My Applications</a>
+    </nav>
+
+    <button class="profile">Student Profile</button>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tag">YOUR FUTURE STARTS HERE</p>
+        <h1>Find Your Dream <span>Internship.</span></h1>
+        <p class="subtitle">
+            Explore exciting opportunities, build your skills
+            and take the first step towards your career.
+        </p>
+
+        <a href="#internships" class="explore-btn">
+            Explore Internships →
+        </a>
+    </div>
+
+    <div class="hero-card">
+        <div class="circle">✦</div>
+        <h2>Build Your Future</h2>
+        <p>Learn • Grow • Achieve</p>
+        <div class="stats">
+            <div><strong>500+</strong><small>Opportunities</small></div>
+            <div><strong>100+</strong><small>Companies</small></div>
+        </div>
+    </div>
+</section>
+
+<section class="internships" id="internships">
+    <div class="section-heading">
+        <div>
+            <p class="tag">OPPORTUNITIES</p>
+            <h2>Featured Internships</h2>
+        </div>
+        <span>Find your next opportunity ↗</span>
+    </div>
+
+    <div class="search-box">
+        <input type="text" id="searchInput"
+        placeholder="Search internship or company...">
+
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="Development">Development</option>
+            <option value="Design">Design</option>
+            <option value="Marketing">Marketing</option>
+            <option value="Data">Data Science</option>
+        </select>
+
+        <button onclick="searchJobs()">Search</button>
+    </div>
+
+    <div class="job-container" id="jobContainer">
+
+        <div class="job-card" data-category="Development">
+            <div class="company-icon">⌘</div>
+            <span class="job-type">Remote</span>
+            <h3>Web Developer Intern</h3>
+            <p>TechNova Solutions</p>
+            <div class="job-info">
+                <span>📍 Remote</span>
+                <span>⏳ 3 Months</span>
+            </div>
+            <div class="job-bottom">
+                <strong>₹8,000 / month</strong>
+                <button onclick="applyJob('Web Developer Intern')">
+                    Apply Now →
+                </button>
+            </div>
+        </div>
+
+        <div class="job-card" data-category="Design">
+            <div class="company-icon purple">✦</div>
+            <span class="job-type">Hybrid</span>
+            <h3>UI/UX Designer Intern</h3>
+            <p>Creative Minds Studio</p>
+            <div class="job-info">
+                <span>📍 Mumbai</span>
+                <span>⏳ 6 Months</span>
+            </div>
+            <div class="job-bottom">
+                <strong>₹10,000 / month</strong>
+                <button onclick="applyJob('UI/UX Designer Intern')">
+                    Apply Now →
+                </button>
+            </div>
+        </div>
+
+        <div class="job-card" data-category="Marketing">
+            <div class="company-icon orange">↗</div>
+            <span class="job-type">On-site</span>
+            <h3>Digital Marketing Intern</h3>
+            <p>Bright Future Agency</p>
+            <div class="job-info">
+                <span>📍 Surat</span>
+                <span>⏳ 3 Months</span>
+            </div>
+            <div class="job-bottom">
+                <strong>₹6,000 / month</strong>
+                <button onclick="applyJob('Digital Marketing Intern')">
+                    Apply Now →
+                </button>
+            </div>
+        </div>
+
+        <div class="job-card" data-category="Data">
+            <div class="company-icon green">⌁</div>
+            <span class="job-type">Remote</span>
+            <h3>Data Analyst Intern</h3>
+            <p>DataWorks Technologies</p>
+            <div class="job-info">
+                <span>📍 Remote</span>
+                <span>⏳ 4 Months</span>
+            </div>
+            <div class="job-bottom">
+                <strong>₹12,000 / month</strong>
+                <button onclick="applyJob('Data Analyst Intern')">
+                    Apply Now →
+                </button>
+            </div>
+        </div>
+
+    </div>
+    <p id="noResults" hidden>No internships found.</p>
+</section>
+
+<section class="applications" id="applications">
+    <p class="tag">YOUR ACTIVITY</p>
+    <h2>My Applications</h2>
+
+    <div class="application-box">
+        <p>Track your internship applications here.</p>
+        <div id="applicationList">
+            <p class="empty">You haven't applied for any internships yet.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <h2>INTERN<span>X.</span></h2>
+    <p>Discover opportunities. Build your future.</p>
+    <p>© 2026 InternX. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
